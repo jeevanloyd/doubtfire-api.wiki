@@ -6,7 +6,12 @@
 
 
 # Steps for Installation:
+1.[Installing Docker](#Installing_Docker)
+2.[Executing the Docker Command Without Sudo](#Execute_Docker)
+3.[To view the options available to a specific command, type](#Options_Docker)
+4.[Access and Download images from Docker Hub](#Image_download_Docker)
 
+<a id="Installing_Docker"></a>
 ## Step 1 — Installing Docker
 The Docker installation package available in the official Ubuntu repository may not be the latest version. To ensure we get the latest version, we’ll install Docker from the official Docker repository. To do that, we’ll add a new package source, add the GPG key from Docker to ensure the downloads are valid, and then install the package.
 First, update your existing list of packages:
@@ -68,6 +73,7 @@ Output
 ```
 Installing Docker now gives you not just the Docker service (daemon) but also the docker command line utility, or the Docker client. We’ll explore how to use the docker command later in this tutorial
 
+<a id="Execute_Docker"></a>
 ## Step 2 — Executing the Docker Command Without Sudo (Optional)
 
 By default, the docker command can only be run the root user or by a user in the docker group, which is automatically created during Docker’s installation process. If you attempt to run the docker command without prefixing it with sudo or without being in the docker group, you’ll get an output like this:
@@ -94,11 +100,14 @@ Confirm that your user is now added to the docker group by typing:
 Output
 sammy sudo docker
 ```
+<a id="Options_Docker"></a>
 ## Step 3: To view the options available to a specific command, type:
 ```
 docker docker-subcommand --help
 ```
-Step 4: To check whether you can access and download images from Docker Hub, type:
+
+<a id="Image_download_Docker"></a>
+## Step 4: To check whether you can access and download images from Docker Hub, type:
 ```
 	docker run hello-world
 ```
