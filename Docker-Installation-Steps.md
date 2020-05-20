@@ -1,4 +1,4 @@
-# Manual installation steps for Docker
+# Manual Installation Steps for Docker
 
 ### Prerequisites
 1.	Ubuntu 18.04 server set up by following the Ubuntu 18.04 initial server setup guide, including a sudo non-root user and a firewall.
