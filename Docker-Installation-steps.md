@@ -6,10 +6,10 @@
 
 
 # Steps for Installation:
-1.[Installing Docker](#Installing_Docker)
-2.[Executing the Docker Command Without Sudo](#Execute_Docker)
-3.[To view the options available to a specific command, type](#Options_Docker)
-4.[Access and Download images from Docker Hub](#Image_download_Docker)
+* 1.[Installing Docker](#Installing_Docker)
+* 2.[Executing the Docker Command Without Sudo](#Execute_Docker)
+* 3.[To view the options available to a specific command, type](#Options_Docker)
+* 4.[Access and Download images from Docker Hub](#Image_download_Docker)
 
 <a id="Installing_Docker"></a>
 ## Step 1 — Installing Docker
