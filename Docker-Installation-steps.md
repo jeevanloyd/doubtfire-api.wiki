@@ -1,12 +1,13 @@
-Manual installation steps for Docker
+# Manual installation steps for Docker
 
 ### Prerequisites
 1.	Ubuntu 18.04 server set up by following the Ubuntu 18.04 initial server setup guide, including a sudo non-root user and a firewall.
 2.	An account on [Docker Hub](https://hub.docker.com/)   if you wish to create your own images and push them to Docker Hub, as shown in Steps 7 and 8.
 
 
-## Steps:
-Step 1 — Installing Docker
+# Steps for Installation:
+
+## Step 1 — Installing Docker
 The Docker installation package available in the official Ubuntu repository may not be the latest version. To ensure we get the latest version, we’ll install Docker from the official Docker repository. To do that, we’ll add a new package source, add the GPG key from Docker to ensure the downloads are valid, and then install the package.
 First, update your existing list of packages:
 ```	
