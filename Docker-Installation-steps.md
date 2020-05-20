@@ -103,7 +103,7 @@ sammy sudo docker
 <a id="Options_Docker"></a>
 ## Step 3: To view the options available to a specific command, type:
 ```
-docker docker-subcommand --help
+      docker docker-subcommand --help
 ```
 
 <a id="Image_download_Docker"></a>
